@@ -4,47 +4,67 @@
 
 Stills are a design of statue that orient the creature in a standing pose on the statue stand.
 
-**Entling**
+###**Entling**
+_Living trees. Crazy!_
+[[pictures/entling_still.png]]
 
 _Recipe_
 
-
-**Kobold**
-
-_Recipe_
-
-**Ogre**
+---
+###**Kobold**
+_The arrows fly no longer._
+[[pictures/kobold_still.png]]
 
 _Recipe_
 
-**Poyo**
+---
+###**Ogre**
+_It towers over the Hearthlings._
+[[pictures/ogre_still.png]]
 
 _Recipe_
 
-**Rabbit**
+---
+###**Poyo**
+_A decorative piece._
+[[pictures/poyo_still.png]]
 
 _Recipe_
 
-**Skeleton**
+---
+###**Rabbit**
+_This rabbit doesn't bound._
+[[pictures/rabbit_still.png]]
 
 _Recipe_
 
-**Stone Golem - Little**
+---
+###**Stone Golem - Little**
+_Not very intimidating._
 
 _Recipe_
 
-**Stone Golem**
+---
+###**Stone Golem**
+_Stone cold._
 
 _Recipe_
 
-**Wolf**
+---
+###**Wolf**
+_Lifelike._
+[[pictures/wolf_still.png]]
 
 _Recipe_
 
-**Zombie**
+---
+###**Zombie**
+_Good and dead._
+[[pictures/zombie_still.png]]
 
 _Recipe_
 
+---
 ##Poses
 
 
